@@ -1,1 +1,416 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sathwika Reddy | AI & ML Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #151c3d, #243b80);
+            color: white;
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .buttons a {
+            display: inline-block;
+            text-decoration: none;
+            color: white;
+            border: 1px solid white;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .buttons a:hover {
+            background: white;
+            color: #243b80;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: #11182f;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #66d9ff;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 32px;
+            color: #243b80;
+            margin-bottom: 30px;
+        }
+
+        .about {
+            text-align: center;
+            font-size: 18px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .education-card,
+        .project-card,
+        .activity-card,
+        .certificate-card {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .education-card h3,
+        .project-card h3 {
+            color: #243b80;
+            margin-bottom: 8px;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-box {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .skill-box h3 {
+            color: #243b80;
+            margin-bottom: 15px;
+        }
+
+        .skill {
+            display: inline-block;
+            background: #e9efff;
+            color: #243b80;
+            padding: 8px 14px;
+            margin: 5px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact a {
+            color: #243b80;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #11182f;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                margin: 0 5px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Sathwika Reddy Battu</h1>
+
+        <p>Artificial Intelligence & Machine Learning Student</p>
+
+        <div class="buttons">
+            <a href="mailto:battusathwikareddy200@gmail.com">Email Me</a>
+
+            <a href="https://www.linkedin.com/in/battu-sathwika-reddy-64b0b3322"
+               target="_blank">
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/Sathwika-Reddy123"
+               target="_blank">
+                GitHub
+            </a>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#activities">Activities</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p class="about">
+            I am a dedicated and motivated Artificial Intelligence and Machine
+            Learning student seeking opportunities to apply and strengthen my
+            knowledge of Artificial Intelligence, Machine Learning, Python,
+            and data-driven technologies. I am interested in working on
+            real-world projects, developing industry-oriented technical skills,
+            and continuously learning emerging AI technologies.
+        </p>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2>Education</h2>
+
+        <div class="education-card">
+            <h3>Vignan Institute of Technology & Science, Hyderabad</h3>
+            <p><strong>B.Tech – Computer Science and Engineering</strong></p>
+            <p>Artificial Intelligence & Machine Learning</p>
+            <p><strong>2023 – 2027 | CGPA: 9.8</strong></p>
+        </div>
+
+        <div class="education-card">
+            <h3>Narayana Junior College, Hyderabad</h3>
+            <p><strong>Intermediate – MPC</strong></p>
+            <p><strong>2021 – 2023 | Percentage: 98%</strong></p>
+        </div>
+
+        <div class="education-card">
+            <h3>New Generation High School</h3>
+            <p><strong>Secondary School Certificate (SSC)</strong></p>
+            <p><strong>2020 – 2021 | CGPA: 10.0</strong></p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-box">
+                <h3>Technical Skills</h3>
+
+                <span class="skill">Python</span>
+                <span class="skill">Java</span>
+                <span class="skill">C++</span>
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">SQL</span>
+                <span class="skill">DBMS</span>
+                <span class="skill">Data Structures</span>
+                <span class="skill">Machine Learning</span>
+                <span class="skill">Git</span>
+                <span class="skill">GitHub</span>
+            </div>
+
+            <div class="skill-box">
+                <h3>Soft Skills</h3>
+
+                <span class="skill">Problem Solving</span>
+                <span class="skill">Team Collaboration</span>
+                <span class="skill">Communication</span>
+                <span class="skill">Time Management</span>
+                <span class="skill">Adaptability</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Academic Project</h2>
+
+        <div class="project-card">
+            <h3>AI-Based Crop Recommendation System</h3>
+
+            <ul>
+                <li>
+                    Developed an AI-based system to recommend the best crop
+                    using agricultural and environmental data.
+                </li>
+
+                <li>
+                    Implemented Forward Chaining and Backward Chaining
+                    algorithms for intelligent crop prediction.
+                </li>
+
+                <li>
+                    Used Python and machine learning concepts to analyze soil,
+                    rainfall, temperature, and irrigation conditions.
+                </li>
+
+                <li>
+                    Designed the project to support smart farming and improve
+                    crop productivity decisions.
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Activities -->
+    <section id="activities">
+        <h2>Academic Activities</h2>
+
+        <div class="activity-card">
+            <h3>Hackathon – Cultural Etiquette Theme</h3>
+
+            <ul>
+                <li>
+                    Participated in a team-based hackathon focused on
+                    cultural awareness and etiquette solutions.
+                </li>
+
+                <li>
+                    Contributed to idea development, problem analysis,
+                    and presentation.
+                </li>
+
+                <li>
+                    Collaborated effectively under time constraints to
+                    deliver innovative solutions.
+                </li>
+            </ul>
+        </div>
+
+        <div class="activity-card">
+            <h3>Workshops & Technical Training</h3>
+
+            <ul>
+                <li>Attended a workshop on Web Development (HTML, CSS).</li>
+                <li>Participated in SQL and DBMS hands-on training sessions.</li>
+                <li>
+                    Attended technical development workshops focused on
+                    software fundamentals.
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificates">
+        <h2>Certificates</h2>
+
+        <div class="certificate-card">
+            <ul>
+                <li>NPTEL Certified in Programming in Java</li>
+                <li>NPTEL Certified in Machine Learning</li>
+                <li>Data Structures Using Python – Infosys Springboard</li>
+                <li>Technical Certification – HCL GUVI</li>
+                <li>IBM Cognitive Class – Python for Data Science</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <div class="contact">
+            <p>
+                📧 Email:
+                <a href="mailto:battusathwikareddy200@gmail.com">
+                    battusathwikareddy200@gmail.com
+                </a>
+            </p>
+
+            <p>📱 Phone: +91 90146 98945</p>
+
+            <p>
+                💼 LinkedIn:
+                <a href="https://www.linkedin.com/in/battu-sathwika-reddy-64b0b3322"
+                   target="_blank">
+                    View LinkedIn Profile
+                </a>
+            </p>
+
+            <p>
+                💻 GitHub:
+                <a href="https://github.com/Sathwika-Reddy123"
+                   target="_blank">
+                    View GitHub Profile
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sathwika Reddy Battu | AI & ML Portfolio</p>
+    </footer>
+
+</body>
+</html>
 
